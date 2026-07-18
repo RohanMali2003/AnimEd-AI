@@ -77,8 +77,8 @@ For a detailed, step-by-step setup guide for Mac and Windows, please refer to [S
 
 **2. Clone the Repo**
 ```bash
-git clone https://github.com/mustansirr/manima.git
-cd manima
+git clone https://github.com/mustansirr/AnimEd-AI.git
+cd AnimEd-AI
 ```
 
 **3. Start Database**
